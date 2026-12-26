@@ -1,0 +1,9 @@
+# Python 3.12。opencv-contrib-python に cv2 が含まれます。
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.33 ; sys_platform != "darwin" or platform_machine != "x86_64"
+mediapipe==0.10.21 ; sys_platform == "darwin" and platform_machine == "x86_64"
+huggingface-hub>=0.27,<2
+PyAudio==0.2.14
+pydub==0.25.1
+pyopenjtalk-plus==0.4.1.post11
