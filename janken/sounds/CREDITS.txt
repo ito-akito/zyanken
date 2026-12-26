@@ -1,0 +1,13 @@
+音声クレジット
+対象ファイル　janken.wav / aiko.wav / win.wav / lose.wav
+
+HTS Voice "Mei" (mei_normal.htsvoice)
+Released by MMDAgent Project Team
+Copyright (c) 2009-2013 Nagoya Institute of Technology, Department of Computer Science
+Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+https://creativecommons.org/licenses/by/3.0/
+配布元とライセンス
+https://github.com/tsukumijima/pyopenjtalk-plus/blob/master/pyopenjtalk/htsvoice/LICENSE_mei_normal.htsvoice
+
+pyopenjtalk-plus で日本語のかけ声を合成し、発話速度、前後の無音と音量を調整しました。
+この4つのWAVは上記クレジットを添えて CC BY 3.0 で利用できます。
